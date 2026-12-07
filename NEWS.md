@@ -1,3 +1,7 @@
+# dubicube 0.12.6
+
+* Update package metadata
+
 # dubicube 0.12.5
 
 * Fix errors in package build

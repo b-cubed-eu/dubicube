@@ -35,21 +35,33 @@ export(rule_temporal_missing_years)
 import(assertthat)
 import(dplyr)
 import(ggplot2)
-importFrom(assertthat,is.flag)
-importFrom(assertthat,is.string)
-importFrom(boot,boot)
-importFrom(boot,boot.ci)
+importFrom(assertthat,
+  is.flag,
+  is.string
+)
+importFrom(boot,
+  boot,
+  boot.ci
+)
 importFrom(data.table,":=")
 importFrom(dplyr,bind_rows)
-importFrom(effectclass,classification)
-importFrom(effectclass,coarse_classification)
-importFrom(modelr,bootstrap)
-importFrom(modelr,crossv_kfold)
+importFrom(effectclass,
+  classification,
+  coarse_classification
+)
+importFrom(modelr,
+  bootstrap,
+  crossv_kfold
+)
 importFrom(purrr,map)
-importFrom(rlang,.data)
-importFrom(rlang,inherits_any)
-importFrom(stats,pnorm)
-importFrom(stats,qnorm)
-importFrom(stats,sd)
-importFrom(stats,setNames)
+importFrom(rlang,
+  .data,
+  inherits_any
+)
+importFrom(stats,
+  pnorm,
+  qnorm,
+  sd,
+  setNames
+)
 importFrom(tibble,as_tibble)

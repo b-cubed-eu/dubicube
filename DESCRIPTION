@@ -37,6 +37,7 @@ Imports:
 Suggests:
     b3gbi,
     frictionless,
+    microbenchmark,
     testthat (>= 3.0.0),
     tidyr
 Remotes:

@@ -1,7 +1,14 @@
 description: Configuration file for checklist::check_pkg()
 package: yes
 allowed:
-  warnings: []
+  warnings:
+  - motivation: this is from INBO
+    value: "checking CRAN incoming feasibility ... WARNING\nMaintainer: 'Ward Langeraert
+      <ward.langeraert@inbo.be>'\n\nNew submission\n\nUnknown, possibly misspelled,
+      fields in DESCRIPTION:\n  'Remotes'\n\nStrong dependencies not in the CRAN or
+      BioC software repositories:\n  effectclass\nAvailability using Additional_repositories
+      specification:\n  effectclass   yes   https://inbo.r-universe.dev\n\nFound the
+      following (possibly) invalid ROR IDs:\n  ID: 00j54wy13\t(from: DESCRIPTION)"
   notes:
   - motivation: This is just a note that reminds CRAN maintainers to check that the
       submission comes actually from his maintainer and not anybody else.

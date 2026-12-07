@@ -18,3 +18,7 @@ jobs:
     steps:
       - name: "Check package with checklist"
         uses: inbo/actions/check_pkg@main
+        with:
+          cmd: |
+            sudo apt-get update && sudo apt-get install -y libmagick++-dev
+            Rscript -e 'pak::pkg_install("hexSticker")'

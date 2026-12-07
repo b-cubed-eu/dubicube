@@ -42,8 +42,7 @@ Suggests:
     tidyr
 Remotes:
     github::inbo/effectclass
-Additional_repositories: https://inbo.r-universe.dev,
-    https://b-cubed-eu.r-universe.dev/
+Additional_repositories: https://inbo.r-universe.dev
 Config/citeme/communities: b3; inbo
 Config/citeme/keywords: uncertainty quantification; uncertainty
     visualisation; biodiversity indicators; data cubes

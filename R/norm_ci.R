@@ -63,12 +63,13 @@
 # nolint end
 
 norm_ci <- function(
-    t0,
-    t,
-    conf = 0.95,
-    h = function(t) t,
-    hinv = function(t) t,
-    no_bias = FALSE) {
+  t0,
+  t,
+  conf = 0.95,
+  h = function(t) t,
+  hinv = function(t) t,
+  no_bias = FALSE
+) {
   # Keep only finite bootstrap replicates
   fins <- seq_along(t)[is.finite(t)]
   t_h <- h(t[fins])

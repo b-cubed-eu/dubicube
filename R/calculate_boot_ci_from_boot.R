@@ -64,12 +64,13 @@
 #' }
 
 calculate_boot_ci_from_boot <- function(
-    boot_obj,
-    type = c("norm", "basic", "perc", "bca"),
-    conf = 0.95,
-    h = function(t) t,
-    hinv = function(t) t,
-    boot_args = list()) {
+  boot_obj,
+  type = c("norm", "basic", "perc", "bca"),
+  conf = 0.95,
+  h = function(t) t,
+  hinv = function(t) t,
+  boot_args = list()
+) {
   ### Start checks
   stopifnot(
     "`boot_obj` must be a `boot` object (created by boot::boot)." =

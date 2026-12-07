@@ -57,10 +57,11 @@
 # nolint end
 
 perc_ci <- function(
-    t,
-    conf = 0.95,
-    h = function(t) t,
-    hinv = function(t) t) {
+  t,
+  conf = 0.95,
+  h = function(t) t,
+  hinv = function(t) t
+) {
   # Two-sided alpha levels for the CI
   alpha <- (1 + c(-conf, conf)) / 2
 

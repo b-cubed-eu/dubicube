@@ -135,14 +135,15 @@
 # nolint end
 
 bootstrap_cube_raw <- function(
-    data_cube,
-    fun,
-    ...,
-    grouping_var,
-    samples = 1000,
-    ref_group = NA,
-    seed = NA,
-    progress = FALSE) {
+  data_cube,
+  fun,
+  ...,
+  grouping_var,
+  samples = 1000,
+  ref_group = NA,
+  seed = NA,
+  progress = FALSE
+) {
   ### Start checks
   # Check data_cube input
   stopifnot("`data_cube` must be a dataframe." =

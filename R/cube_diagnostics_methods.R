@@ -29,10 +29,11 @@
 
 
 print.cube_diagnostics <- function(
-    x,
-    filter_summary = "ok",
-    sort_summary = NA,
-    ...) {
+  x,
+  filter_summary = "ok",
+  sort_summary = NA,
+  ...
+) {
   # Mapping between severity levels and visual symbols
   sev_symbols <- c(
     ok = "\U0001f7e2",            # green

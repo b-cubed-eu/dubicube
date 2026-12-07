@@ -160,16 +160,17 @@
 # nolint end
 
 cross_validate_cube <- function(
-    data_cube,
-    fun,
-    ...,
-    grouping_var,
-    out_var = "taxonKey",
-    crossv_method = c("loo", "kfold"),
-    k = ifelse(crossv_method == "kfold", 5, NA),
-    max_out_cats = 1000,
-    processed_cube = TRUE,
-    progress = FALSE) {
+  data_cube,
+  fun,
+  ...,
+  grouping_var,
+  out_var = "taxonKey",
+  crossv_method = c("loo", "kfold"),
+  k = ifelse(crossv_method == "kfold", 5, NA),
+  max_out_cats = 1000,
+  processed_cube = TRUE,
+  progress = FALSE
+) {
   ### Start checks
   # Check data_cube input
   data_cube <- get_cube_data(

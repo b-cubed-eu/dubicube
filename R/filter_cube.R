@@ -77,11 +77,12 @@
 #' identical(filtered_cube1$data, filtered_cube2$data)
 
 filter_cube <- function(
-    data_cube,
-    rules = NULL,
-    diagnostics = NULL,
-    ...,
-    process_cube_args = list()) {
+  data_cube,
+  rules = NULL,
+  diagnostics = NULL,
+  ...,
+  process_cube_args = list()
+) {
   stopifnot(
     "`data_cube` must be of class 'processed_cube'" =
       inherits(data_cube, "processed_cube")

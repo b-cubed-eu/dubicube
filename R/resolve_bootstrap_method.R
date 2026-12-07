@@ -93,12 +93,13 @@
 #'   method = "smart"
 #' )
 resolve_bootstrap_method <- function(
-    df,
-    fun,
-    ...,
-    cat_var,
-    ref_group = NA,
-    method = "smart") {
+  df,
+  fun,
+  ...,
+  cat_var,
+  ref_group = NA,
+  method = "smart"
+) {
   ### Start checks
   stopifnot("`method` must be a character string of length 1." =
               is.character(method) && length(method) == 1)

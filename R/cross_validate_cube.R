@@ -129,7 +129,6 @@
 #' @importFrom rlang .data
 #' @importFrom tibble as_tibble
 #' @importFrom stats setNames
-#' @importFrom data.table :=
 #' @importFrom modelr crossv_kfold
 #' @importFrom purrr map
 #'
@@ -330,15 +329,13 @@ cross_validate_cube <- function(
     dplyr::rename("rep_cv" = "diversity_val") %>%
     dplyr::left_join(t0, by = grouping_var) %>%
     dplyr::rename("est_original" = "diversity_val") %>%
-    dplyr::rowwise() %>%
     dplyr::mutate(
-      error =  .data$rep_cv - .data$est_original,
+      error = .data$rep_cv - .data$est_original,
       sq_error = .data$error^2,
       abs_error = abs(.data$error),
       rel_error = .data$abs_error / (.data$est_original + 10^-8),
       perc_error = .data$rel_error * 100
     ) %>%
-    dplyr::ungroup() %>%
     dplyr::mutate(
       mre = mean(.data$rel_error),
       mse = mean(.data$sq_error),
@@ -347,10 +344,11 @@ cross_validate_cube <- function(
     ) %>%
     dplyr::arrange(dplyr::across(dplyr::all_of(grouping_var))) %>%
     dplyr::select("id_cv", dplyr::all_of(grouping_var),
-                  !!out_col_name := "cat_left_out",
+                  "cat_left_out",
                   "rep_cv", "est_original",
                   dplyr::everything()) %>%
     as.data.frame()
+  names(out_df)[names(out_df) == "cat_left_out"] <- out_col_name
 
   return(out_df)
 }

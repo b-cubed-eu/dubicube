@@ -43,7 +43,6 @@ importFrom(boot,
   boot,
   boot.ci
 )
-importFrom(data.table,":=")
 importFrom(dplyr,bind_rows)
 importFrom(effectclass,
   classification,

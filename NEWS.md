@@ -1,6 +1,8 @@
-# dubicube 0.12.6
+# dubicube 1.0.0
 
-* Update package metadata
+* Update stable package metadata
+* Remove **data.table** dependency #101
+* Solve deprecated features (#102, #103, #116)
 
 # dubicube 0.12.5
 

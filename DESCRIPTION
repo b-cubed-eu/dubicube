@@ -27,7 +27,7 @@ Depends:
 Imports:
     assertthat,
     boot,
-    dplyr,
+    dplyr (>= 1.1.0),
     effectclass,
     ggplot2,
     modelr,

@@ -283,7 +283,7 @@ There are two species that have a big effect on the calculation of our statistic
 If we go back to the source of the data, we see that the data cube includes records from two large datasets strictly dedicated to these two species ([2481174](https://www.gbif.org/dataset/355b8ff9-7bd9-49c3-92af-f6741b8bd0cb), [2481139](https://www.gbif.org/dataset/6c860eb3-83ba-48c3-9328-a7b3c7a3c7b4)).
 
 ```{r}
-index <- match("bird_cube_belgium_mgrs10", resources(b3data_package))
+index <- match("bird_cube_belgium_mgrs10", resource_names(b3data_package))
 b3data_package$resources[[index]]$sources
 ```
 

@@ -1,3 +1,8 @@
+# dubicube 1.1.0
+
+* Implement more advanced diagnostic rules
+* Create rule constructor function for users to create own rules 
+
 # dubicube 1.0.1
 
 * Fix GHA to create release when pushed to main

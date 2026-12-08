@@ -27,7 +27,6 @@
 * Update tutorials content based on internal review
 * Add `process_cube_args` argument in `filter_cube()`
 * Change `"heatmap"` to `"rule"` option in `plot.cube_diagnostics()`
->>>>>>> abea236c0d0f6c5b719b9639541c35fb89e60e19
 
 # dubicube 0.12.0
 

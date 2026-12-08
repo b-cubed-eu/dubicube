@@ -140,16 +140,22 @@ processed_cube
 Suppose we are interested in the average number of observations per grid cell per year.
 We create the function `mean_obs()` to calculate this.
 
+```{r, echo=FALSE}
+# nolint start: object_usage_linter.
+```
+
 ```{r}
 # Function to calculate the mean of observations per grid cell per year
 mean_obs <- function(data) {
-  obs <- x <- NULL
-
   data %>%
-    dplyr::mutate(x = mean(obs), .by = "cellCode") %>%
-    dplyr::summarise(diversity_val = mean(x), .by = "year") %>%
+    mutate(x = mean(obs), .by = "cellCode") %>%
+    summarise(diversity_val = mean(x), .by = "year") %>%
     as.data.frame()
 }
+```
+
+```{r, echo=FALSE}
+# nolint end: object_usage_linter.
 ```
 
 We get the following results:
@@ -277,7 +283,7 @@ There are two species that have a big effect on the calculation of our statistic
 If we go back to the source of the data, we see that the data cube includes records from two large datasets strictly dedicated to these two species ([2481174](https://www.gbif.org/dataset/355b8ff9-7bd9-49c3-92af-f6741b8bd0cb), [2481139](https://www.gbif.org/dataset/6c860eb3-83ba-48c3-9328-a7b3c7a3c7b4)).
 
 ```{r}
-index <- match("bird_cube_belgium_mgrs10", resources(b3data_package))
+index <- match("bird_cube_belgium_mgrs10", resource_names(b3data_package))
 b3data_package$resources[[index]]$sources
 ```
 

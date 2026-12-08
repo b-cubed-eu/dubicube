@@ -8,13 +8,13 @@
   "codeRepository": "https://github.com/b-cubed-eu/dubicube",
   "issueTracker": "https://github.com/b-cubed-eu/dubicube/issues",
   "license": "https://spdx.org/licenses/MIT",
-  "version": "0.12.0",
+  "version": "1.1.0",
   "programmingLanguage": {
     "@type": "ComputerLanguage",
     "name": "R",
     "url": "https://r-project.org"
   },
-  "runtimePlatform": "R version 4.5.1 (2025-06-13 ucrt)",
+  "runtimePlatform": "R version 4.6.1 (2026-06-24 ucrt)",
   "author": [
     {
       "@type": "Person",
@@ -59,7 +59,13 @@
       "@type": "SoftwareApplication",
       "identifier": "b3gbi",
       "name": "b3gbi",
-      "sameAs": "https://github.com/b-cubed-eu/b3gbi"
+      "provider": {
+        "@id": "https://cran.r-project.org",
+        "@type": "Organization",
+        "name": "Comprehensive R Archive Network (CRAN)",
+        "url": "https://cran.r-project.org"
+      },
+      "sameAs": "https://CRAN.R-project.org/package=b3gbi"
     },
     {
       "@type": "SoftwareApplication",
@@ -72,6 +78,18 @@
         "url": "https://cran.r-project.org"
       },
       "sameAs": "https://CRAN.R-project.org/package=frictionless"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "identifier": "microbenchmark",
+      "name": "microbenchmark",
+      "provider": {
+        "@id": "https://cran.r-project.org",
+        "@type": "Organization",
+        "name": "Comprehensive R Archive Network (CRAN)",
+        "url": "https://cran.r-project.org"
+      },
+      "sameAs": "https://CRAN.R-project.org/package=microbenchmark"
     },
     {
       "@type": "SoftwareApplication",
@@ -132,20 +150,9 @@
     },
     "4": {
       "@type": "SoftwareApplication",
-      "identifier": "data.table",
-      "name": "data.table",
-      "provider": {
-        "@id": "https://cran.r-project.org",
-        "@type": "Organization",
-        "name": "Comprehensive R Archive Network (CRAN)",
-        "url": "https://cran.r-project.org"
-      },
-      "sameAs": "https://CRAN.R-project.org/package=data.table"
-    },
-    "5": {
-      "@type": "SoftwareApplication",
       "identifier": "dplyr",
       "name": "dplyr",
+      "version": ">= 1.1.0",
       "provider": {
         "@id": "https://cran.r-project.org",
         "@type": "Organization",
@@ -154,13 +161,13 @@
       },
       "sameAs": "https://CRAN.R-project.org/package=dplyr"
     },
-    "6": {
+    "5": {
       "@type": "SoftwareApplication",
       "identifier": "effectclass",
       "name": "effectclass",
       "sameAs": "https://github.com/inbo/effectclass"
     },
-    "7": {
+    "6": {
       "@type": "SoftwareApplication",
       "identifier": "ggplot2",
       "name": "ggplot2",
@@ -172,7 +179,7 @@
       },
       "sameAs": "https://CRAN.R-project.org/package=ggplot2"
     },
-    "8": {
+    "7": {
       "@type": "SoftwareApplication",
       "identifier": "modelr",
       "name": "modelr",
@@ -184,7 +191,7 @@
       },
       "sameAs": "https://CRAN.R-project.org/package=modelr"
     },
-    "9": {
+    "8": {
       "@type": "SoftwareApplication",
       "identifier": "purrr",
       "name": "purrr",
@@ -196,7 +203,7 @@
       },
       "sameAs": "https://CRAN.R-project.org/package=purrr"
     },
-    "10": {
+    "9": {
       "@type": "SoftwareApplication",
       "identifier": "rlang",
       "name": "rlang",
@@ -208,7 +215,7 @@
       },
       "sameAs": "https://CRAN.R-project.org/package=rlang"
     },
-    "11": {
+    "10": {
       "@type": "SoftwareApplication",
       "identifier": "tibble",
       "name": "tibble",
@@ -222,7 +229,7 @@
     },
     "SystemRequirements": null
   },
-  "fileSize": "2841.055KB",
+  "fileSize": "2845.275KB",
   "citation": [
     {
       "@type": "SoftwareSourceCode",
@@ -239,7 +246,7 @@
           "familyName": "Van Daele"
         }
       ],
-      "name": "dubicube: Calculation and Interpretation of Data Cube Indicator Uncertainty. Version 0.12.0",
+      "name": "dubicube: Calculation and Interpretation of Data Cube Indicator Uncertainty. Version 1.1.0",
       "identifier": "10.5281/zenodo.14850237",
       "url": "https://b-cubed-eu.github.io/dubicube/",
       "@id": "https://doi.org/10.5281/zenodo.14850237",

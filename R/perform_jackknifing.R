@@ -35,12 +35,13 @@
 #' @noRd
 
 perform_jackknifing <- function(
-    df,
-    fun,
-    ...,
-    grouping_var,
-    ref_group = NA,
-    progress = FALSE) {
+  df,
+  fun,
+  ...,
+  grouping_var,
+  ref_group = NA,
+  progress = FALSE
+) {
   ### Start checks
   # Check fun input
   stopifnot("`fun` must be a function." = is.function(fun))

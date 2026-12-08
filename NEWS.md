@@ -1,7 +1,33 @@
-# dubicube 0.12.1
+# dubicube 1.1.0
 
 * Implement more advanced diagnostic rules
 * Create rule constructor function for users to create own rules 
+
+# dubicube 1.0.0
+
+* Update stable package metadata
+* Remove **data.table** dependency #101
+* Solve deprecated features (#102, #103, #116)
+
+# dubicube 0.12.5
+
+* Fix errors in package build
+
+# dubicube 0.12.4
+
+* Fix code to ensure compatibility with **b3gbi** package
+
+# dubicube 0.12.3
+
+* Add `process_cube_args` in filter function vignette #111
+* Fix bug in rule functions after update example cube in vignette #112
+
+# dubicube 0.12.2
+
+* Update tutorials content based on internal review
+* Add `process_cube_args` argument in `filter_cube()`
+* Change `"heatmap"` to `"rule"` option in `plot.cube_diagnostics()`
+>>>>>>> abea236c0d0f6c5b719b9639541c35fb89e60e19
 
 # dubicube 0.12.0
 

@@ -89,13 +89,14 @@
 #' )
 
 derive_bootstrap_method <- function(
-    df,
-    fun,
-    ...,
-    cat_var,
-    min_cat = 2,
-    max_cat = 5,
-    index = -1) {
+  df,
+  fun,
+  ...,
+  cat_var,
+  min_cat = 2,
+  max_cat = 5,
+  index = -1
+) {
   ### Start checks
   # Check df input
   stopifnot("`df` must be a dataframe." = inherits(df, "data.frame"))

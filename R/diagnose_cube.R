@@ -58,10 +58,11 @@
 #' diag <- diagnose_cube(processed_cube, filter_summary = "important")
 
 diagnose_cube <- function(
-    data_cube,
-    rules = "basic",
-    verbose = TRUE,
-    ...) {
+  data_cube,
+  rules = "basic",
+  verbose = TRUE,
+  ...
+) {
   # Check input
   stopifnot("`data_cube` must be of class 'processed_cube'" =
               inherits(data_cube, "processed_cube"))

@@ -130,14 +130,15 @@
 # nolint end
 
 calculate_acceleration <- function(
-    data_cube,
-    fun,
-    ...,
-    grouping_var,
-    ref_group = NA,
-    influence_method = "usual",
-    processed_cube = TRUE,
-    progress = FALSE) {
+  data_cube,
+  fun,
+  ...,
+  grouping_var,
+  ref_group = NA,
+  influence_method = "usual",
+  processed_cube = TRUE,
+  progress = FALSE
+) {
   ### Start checks
   # fun, grouping_var, ref_group and progress are checked in
   # perform_jackknifing function

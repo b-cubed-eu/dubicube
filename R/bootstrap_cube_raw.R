@@ -135,14 +135,15 @@
 # nolint end
 
 bootstrap_cube_raw <- function(
-    data_cube,
-    fun,
-    ...,
-    grouping_var,
-    samples = 1000,
-    ref_group = NA,
-    seed = NA,
-    progress = FALSE) {
+  data_cube,
+  fun,
+  ...,
+  grouping_var,
+  samples = 1000,
+  ref_group = NA,
+  seed = NA,
+  progress = FALSE
+) {
   ### Start checks
   # Check data_cube input
   stopifnot("`data_cube` must be a dataframe." =
@@ -263,7 +264,11 @@ bootstrap_cube_raw <- function(
 
       df %>%
         dplyr::filter(.data[[matching_col]] != !!ref_group) %>%
-        dplyr::left_join(ref_val, by = setdiff(grouping_var, matching_col)) %>%
+        safe_join(
+          ref_val,
+          by = setdiff(grouping_var, matching_col),
+          type = "left"
+        ) %>%
         dplyr::mutate(diversity_val = .data$diversity_val - .data$ref_val) %>%
         dplyr::select(-"ref_val")
     })

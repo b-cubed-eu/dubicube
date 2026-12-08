@@ -1,3 +1,4 @@
+# nolint start
 hexSticker::sticker(
   "man/figures/logo-raw.png", package = "dubicube",
   p_size = 27, p_color = "#48A529", p_x = 1.02, p_y = 1.42,
@@ -7,3 +8,4 @@ hexSticker::sticker(
 )
 
 usethis::use_logo("man/figures/hexa-sticker.png")
+# nolint end

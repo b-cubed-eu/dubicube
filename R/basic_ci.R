@@ -59,11 +59,12 @@
 # nolint end
 
 basic_ci <- function(
-    t0,
-    t,
-    conf = 0.95,
-    h = function(t) t,
-    hinv = function(t) t) {
+  t0,
+  t,
+  conf = 0.95,
+  h = function(t) t,
+  hinv = function(t) t
+) {
   # Two-sided alpha levels for the CI
   alpha <- (1 + c(-conf, conf)) / 2
 

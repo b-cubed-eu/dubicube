@@ -2,14 +2,14 @@ description: Configuration file for checklist::check_pkg()
 package: yes
 allowed:
   warnings:
-  - motivation: Not in mainstream repo
+  - motivation: 00j54wy13 is the valid ROR ID for INBO, but ror.org throttles automated
+      requests from R CMD check (HTTP 429).
     value: "checking CRAN incoming feasibility ... WARNING\nMaintainer: 'Ward Langeraert
       <ward.langeraert@inbo.be>'\n\nNew submission\n\nUnknown, possibly misspelled,
       fields in DESCRIPTION:\n  'Remotes'\n\nStrong dependencies not in the CRAN or
-      BioC software repositories:\n  effectclass\nSuggests or Enhances not in mainstream
-      repositories:\n  b3gbi\nAvailability using Additional_repositories specification:\n
-      \ effectclass   yes   https://inbo.r-universe.dev       \n  b3gbi         yes
-      \  https://b-cubed-eu.r-universe.dev/"
+      BioC software repositories:\n  effectclass\nAvailability using Additional_repositories
+      specification:\n  effectclass   yes   https://inbo.r-universe.dev\n\nFound the
+      following (possibly) invalid ROR IDs:\n  ID: 00j54wy13\t(from: DESCRIPTION)"
   notes:
   - motivation: This is just a note that reminds CRAN maintainers to check that the
       submission comes actually from his maintainer and not anybody else.
@@ -23,7 +23,6 @@ required:
 - DESCRIPTION
 - R CMD check
 - checklist
-- codemeta
 - documentation
 - filename conventions
 - folder conventions
@@ -39,3 +38,4 @@ spelling:
   - LICENSE.md
   - docs
 pak: []
+gha_install: []

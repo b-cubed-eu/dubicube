@@ -161,11 +161,12 @@ get_cube_data <- function(data_cube, processed_cube = TRUE) {
 #' @importFrom rlang .data
 
 calc_stat_by_group <- function(
-    data_cube,
-    fun,
-    ...,
-    grouping_var = NA,
-    ref_group = NA) {
+  data_cube,
+  fun,
+  ...,
+  grouping_var = NA,
+  ref_group = NA
+) {
   if (!is.na(ref_group)) {
     # Check if ref_group is present in grouping_var
     matching_col <- grouping_var[

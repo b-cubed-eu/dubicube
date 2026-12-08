@@ -1,6 +1,6 @@
 Package: dubicube
 Title: Calculation and Interpretation of Data Cube Indicator Uncertainty
-Version: 0.12.5
+Version: 1.0.0
 Authors@R: c(
     person("Ward", "Langeraert", , "ward.langeraert@inbo.be", role = c("aut", "cre"),
            comment = c(ORCID = "0000-0002-5900-8109", affiliation = "Research Institute for Nature and Forest (INBO)")),
@@ -27,8 +27,7 @@ Depends:
 Imports:
     assertthat,
     boot,
-    data.table,
-    dplyr,
+    dplyr (>= 1.1.0),
     effectclass,
     ggplot2,
     modelr,
@@ -38,18 +37,17 @@ Imports:
 Suggests:
     b3gbi,
     frictionless,
+    microbenchmark,
     testthat (>= 3.0.0),
     tidyr
-Remotes: 
-    github::b-cubed-eu/b3gbi,
+Remotes:
     github::inbo/effectclass
-Additional_repositories: https://inbo.r-universe.dev,
-    https://b-cubed-eu.r-universe.dev/
-Config/checklist/communities: b3; inbo
-Config/checklist/keywords: uncertainty quantification; uncertainty
+Additional_repositories: https://inbo.r-universe.dev
+Config/citeme/communities: b3; inbo
+Config/citeme/keywords: uncertainty quantification; uncertainty
     visualisation; biodiversity indicators; data cubes
 Config/Needs/website: rmarkdown
-Config/roxygen2/version: 8.0.0
+Config/roxygen2/version: 8.1.0
 Config/testthat/edition: 3
 Encoding: UTF-8
 Language: en-GB

@@ -91,12 +91,13 @@
 # nolint end
 
 bca_ci <- function(
-    t0,
-    t,
-    a,
-    conf = 0.95,
-    h = function(t) t,
-    hinv = function(t) t) {
+  t0,
+  t,
+  a,
+  conf = 0.95,
+  h = function(t) t,
+  hinv = function(t) t
+) {
   # Two-sided alpha levels for the CI
   alpha <- (1 + c(-conf, conf)) / 2
   zalpha <- stats::qnorm(alpha)

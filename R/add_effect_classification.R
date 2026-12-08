@@ -73,11 +73,12 @@
 # nolint end
 
 add_effect_classification <- function(
-    df,
-    cl_columns,
-    threshold,
-    reference = 0,
-    coarse = TRUE) {
+  df,
+  cl_columns,
+  threshold,
+  reference = 0,
+  coarse = TRUE
+) {
   ### Start checks
   # Check dataframe input
   stopifnot("`df` must be a dataframe." =

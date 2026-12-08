@@ -1,3 +1,7 @@
+# dubicube 1.0.1
+
+* Fix GHA to create release when pushed to main
+
 # dubicube 1.0.0
 
 * Update stable package metadata
